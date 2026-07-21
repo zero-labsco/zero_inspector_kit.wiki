@@ -47,25 +47,6 @@ No additional configuration needed.
 
 无需额外配置。
 
-### Desktop (Linux / macOS / Windows)
-
-Desktop platforms use `sqflite_common_ffi` for database operations. Add the following to your `main()` function before `runApp`:
-
-桌面平台使用 `sqflite_common_ffi` 进行数据库操作。在 `main()` 函数的 `runApp` 之前添加以下代码：
-
-```dart
-import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-
-void main() {
-  // Initialize FFI for desktop database support
-  // 为桌面平台初始化 FFI 数据库支持
-  sqfliteFfiInit();
-  databaseFactory = databaseFactoryFfi;
-
-  ZeroInspectorKit.runAppWithInspector(const MyApp());
-}
-```
-
 ## Import / 导入
 
 ```dart

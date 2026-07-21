@@ -52,23 +52,6 @@ When searching within a database, matching cell values are highlighted in accent
 - Horizontal and vertical scrollable data table / 水平和垂直可滚动的数据表
 - Row count display (filtered / total) when searching / 搜索时显示行数（过滤/总数）
 
-## Desktop Support / 桌面平台支持
-
-Desktop platforms (Linux, macOS, Windows) require `sqflite_common_ffi`:
-
-桌面平台需要 `sqflite_common_ffi`：
-
-```dart
-import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-
-void main() {
-  sqfliteFfiInit();
-  databaseFactory = databaseFactoryFfi;
-
-  ZeroInspectorKit.runAppWithInspector(const MyApp());
-}
-```
-
 ## Custom Database Provider / 自定义数据库提供者
 
 For non-SQLite databases, see [Custom Database Provider](Custom-Database-Provider).

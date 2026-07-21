@@ -14,7 +14,7 @@ A powerful Flutter plugin for in-app developer console, providing real-time debu
 | **Database Viewer** | SQLite inspection with table data / 数据库查看 |
 | **Route Tracker** | Navigation history tracking / 路由追踪 |
 | **Fuzzy Search** | Search in all viewers / 三大查看器模糊搜索 |
-| **Cross-platform** | Android, iOS, Linux, macOS, Windows / 跨平台支持 |
+| **Cross-platform** | Android, iOS / 跨平台支持 |
 
 ## 📚 Table of Contents / 目录
 

@@ -12,9 +12,9 @@
 
 ### Q: What platforms are supported? / 支持哪些平台？
 
-**A:** Android, iOS, Linux, macOS, and Windows. Desktop platforms require `sqflite_common_ffi` for database support.
+**A:** Android and iOS.
 
-支持 Android、iOS、Linux、macOS 和 Windows。桌面平台需要 `sqflite_common_ffi` 来支持数据库功能。
+支持 Android 和 iOS。
 
 ---
 
@@ -81,28 +81,8 @@ InspectorLogInterceptor.instance.onLogCaptured = (entry) {
 
 ---
 
-### Q: Does database viewer work on desktop? / 数据库查看器在桌面平台能用吗？
-
-**A:** Yes, but you need to initialize `sqflite_common_ffi` first:
-
-可以，但需要先初始化 `sqflite_common_ffi`：
-
-```dart
-sqfliteFfiInit();
-databaseFactory = databaseFactoryFfi;
-```
-
----
-
 ## UI / 界面
 
-### Q: The inspector panel gets pushed up when keyboard appears. / 键盘弹出时检查器面板被顶起来了。
-
-**A:** This was fixed in v1.0.6. The floating button and panel are rendered via `Overlay`, which is independent of the page layout and not affected by keyboard.
-
-此问题已在 v1.0.6 修复。悬浮按钮和面板通过 `Overlay` 渲染，独立于页面布局，不受键盘影响。
-
----
 
 ### Q: How to use search? / 如何使用搜索？
 
