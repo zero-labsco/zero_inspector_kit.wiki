@@ -8,7 +8,7 @@ Add the following to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  zero_inspector_kit: ^1.4.2
+  zero_inspector_kit: ^1.5.0
 ```
 
 Then run:
@@ -30,7 +30,7 @@ dependencies:
   zero_inspector_kit:
     git:
       url: https://github.com/zero-labsco/zero_inspector_kit.git
-      ref: release/v1.4.2
+      ref: release/v1.5.0
 ```
 
 ## Platform Setup / 平台配置
@@ -59,23 +59,6 @@ import 'package:zero_inspector_kit/zero_inspector_kit.dart';
 |-------------|---------|
 | Flutter | >= 3.3.0 |
 | Dart SDK | >= 3.11.0 < 4.0.0 |
-
-## Quick Try (no version needed) / 免版本号快速体验
-
-Want to try it without adding a dependency? Just clone the repo and run the bundled demo:
-
-想先体验、不想手动加依赖？直接克隆仓库运行自带的 demo 即可：
-
-```bash
-git clone https://github.com/zero-labsco/zero_inspector_kit.git
-cd zero_inspector_kit/example
-flutter pub get
-flutter run
-```
-
-The `example/` app references the package via a local `path:` dependency, so it always tracks the latest code — no version number to manage.
-
-`example/` 通过本地 `path:` 依赖引用本插件，始终跟随最新代码，无需管理任何版本号。
 
 ## Next Steps / 下一步
 
