@@ -30,7 +30,7 @@ dependencies:
   zero_inspector_kit:
     git:
       url: https://github.com/zero-labsco/zero_inspector_kit.git
-      ref: release/v1.5.0
+      ref: release/v1.5.1
 ```
 
 ## Platform Setup / 平台配置
