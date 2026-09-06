@@ -8,7 +8,7 @@ Add the following to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  zero_inspector_kit: ^1.8.1
+  zero_inspector_kit: ^1.9.0
 ```
 
 Then run:
@@ -30,7 +30,7 @@ dependencies:
   zero_inspector_kit:
     git:
       url: https://github.com/zero-labsco/zero_inspector_kit.git
-      ref: release/v1.8.1
+      ref: release/v1.9.0
 ```
 
 ## Platform Setup / 平台配置
