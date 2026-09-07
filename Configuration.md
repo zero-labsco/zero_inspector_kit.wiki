@@ -8,7 +8,7 @@
 | `enableLogCapture` | bool | `true` | Enable log capture / 启用日志捕获 |
 | `enableNetworkCapture` | bool | `true` | Enable network interception / 启用网络拦截 |
 | `enableErrorCapture` | bool | `true` | Enable error aggregation (Errors tab) / 启用异常聚合（Errors 标签页） |
-| `enablePersistence` | bool | `true` | Persist logs/network/errors to a SQLite ring buffer and replay on launch / 将日志/网络/异常落盘到 SQLite 环形缓冲并在启动时回放 |
+| `enablePersistence` | bool | `true` | Persist logs/network/errors to a SQLite ring buffer; logs & errors replay on launch / 将日志/网络/异常落盘到 SQLite 环形缓冲，启动时回放日志与异常 |
 | `enableFlutterLeakTracker` | bool | `true` | Bridge Flutter's official `MemoryAllocations` as a second leak-detection source / 桥接 Flutter 官方 `MemoryAllocations` 作为泄漏检测第二来源 |
 | `enableDatabaseScan` | bool | `true` | Enable database scan / 启用数据库扫描 |
 | `enableRouteTracking` | bool | `true` | Enable route tracking / 启用路由追踪 |
