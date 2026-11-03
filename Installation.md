@@ -8,7 +8,7 @@ Add the following to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  zero_inspector_kit: ^2.0.1
+  zero_inspector_kit: ^2.1.0
 ```
 
 Then run:
@@ -30,7 +30,7 @@ dependencies:
   zero_inspector_kit:
     git:
       url: https://github.com/zero-labsco/zero_inspector_kit.git
-      ref: release/v2.0.1
+      ref: release/v2.1.0
 ```
 
 ## OpenHarmony / 鸿蒙
@@ -44,7 +44,7 @@ dependencies:
   zero_inspector_kit:
     git:
       url: https://github.com/zero-labsco/zero_inspector_kit.git
-      ref: ohos/v2.0.1
+      ref: ohos/v2.1.0
 ```
 
 Requires the OpenHarmony Flutter SDK and DevEco Studio; the bundled `ohos/` native module must be built as part of your OHOS app.
